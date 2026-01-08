@@ -27,6 +27,28 @@ build/Release
 # https://docs.npmjs.com/misc/faq#should-i-check-my-node-modules-folder-into-git
 node_modules
 
+# Build output
+**/build/
+**/dist/
+
+# Large 3D model files
+*.glb
+*.gltf
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# C# projects
+*.csproj
+*.unityproj
+*.sln
+
 # =========================
 # Operating System Files
 # =========================
